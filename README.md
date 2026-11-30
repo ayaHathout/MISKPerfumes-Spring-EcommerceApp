@@ -59,6 +59,7 @@ Follow these steps to run the backend locally:
 ```bash
 git clone https://github.com/ghaidaaeldsoky/Restful-E-Commerce-App-Spring.git
 cd Restful-E-Commerce-App-Spring
+cd misk
 ```
 
 2. **Create a MySQL database** (e.g., `misk_db`) and update the database configuration in `src/main/resources/application.properties`:

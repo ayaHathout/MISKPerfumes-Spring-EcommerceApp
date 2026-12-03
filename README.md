@@ -20,7 +20,7 @@
 
 ## 📖 Overview
 
-MISK is a full-stack e-commerce platform for selling perfumes, built as the ITI graduation project by a team of five. This repository contains the **Spring Boot backend**. The frontend is a separate Angular application: [MISK Angular Frontend](https://github.com/ayaHathout/MISKPerfumes-EcommerceApp-frontend).
+MISK is a full-stack e-commerce platform for selling perfumes, built as the ITI graduation project by a team of five. This repository contains the **Spring Boot backend**. The frontend is a separate Angular application: [MISK Angular Frontend](https://github.com/ayaHathout/MISKPerfumes-Angular-EcommerceApp).
 
 ## 🚀 Features
 
